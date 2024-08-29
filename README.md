@@ -67,15 +67,7 @@
   <img src="https://img.shields.io/badge/Windows%2011-%230079d5.svg?logo=Windows%2011&logoColor=white" />
 </div>
 <div align="center">
-  <img src="https://img.shields.io/badge/Debian-D70A53?logo=debian&logoColor=white" />
-</div>
-  
-  <h2 align="center">[PT-BR] SO's que já usei:</h2> 
-<div align="center">
-    <img src="https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white" />
-</div>
-<div align="center">
-    <img src="https://img.shields.io/badge/Arch%20Linux-1793D1?logo=arch-linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arch%20Linux-1793D1?logo=arch-linux&logoColor=white" />
 </div>
   
   <h2 align="center">[PT-BR] Minhas redes:</h2>
