@@ -2,7 +2,7 @@
 
 # 📊 GitHub Stats:
 <div align="center">
-  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical)<br/>  
+  <!-- https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical<br/>   -->
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Cauanz&theme=radical&hide_border=false" align="center" /><br/>  
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cauanz&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact" align="center" /><br/>
 </div>
