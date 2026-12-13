@@ -1,85 +1,93 @@
-<h1 align="center">Hello, I'm Cauan !!! 😃</h1>
-
-# 📊 GitHub Stats:
 <div align="center">
-  <!-- https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical<br/>   -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Cauanz&theme=radical&hide_border=false" align="center" /><br/>  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cauanz&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact" align="center" /><br/>
+  <h1>Olá, eu sou o Cauan! 👋</h1>
+  <p><strong>Desenvolvedor Full-Stack & Entusiasta de Engenharia e Analise de Dados</strong></p>
+  <p>Formado em Análise e Desenvolvimento de Sistemas (UNINTER) • Pós-graduado em Engenharia de Dados</p>
+
+  <p>
+    <a href="https://www.linkedin.com/in/cauan-zelazowski-019371252/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:SEU_EMAIL_AQUI" target="_blank">
+      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+  </p>
 </div>
 
-<!-- [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=800&lines=Futuro+Front-End+Web+Developer!!!;Cursando+Analise+e+Desenvolvimento+de+Sistemas!!!)](https://git.io/typing-svg) -->
+---
 
-<!-- <div>
-  <img align="left" width="43%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cauanz&layout=compact" />
-  <img align="center" width="47%" src="https://github-readme-stats.vercel.app/api?username=Cauanz&show_icons=true&theme=dracula"/>
-</div> -->
+### 👨‍💻 Sobre mim
 
-# 💫 About Me:
-<hr>
-[PT-BR] Estou aprendendo e estudando programação desde 2023, sempre estive conectado com tecnologia desde minha infância, mas nunca em programação, então embarquei nessa jornada, tenho desenvolvido alguns projetos pessoais usando as tecnologias abaixo que sei/estou aprendendo
+Desenvolvo aplicações web e soluções orientadas a dados desde 2023. Minha base combina desenvolvimento **Front-End e Back-End** (React, Next.js, TypeScript, Node.js, Python e Java) com fundamentos de **Engenharia de Dados**, sempre buscando construir software limpo, performático e funcional.
 
-<!-- <p align='center'>[EN-US] I'm learning and studying programming since 2023, I've always been connected with technology since my childhood, but never in programming, so I embarked on this journey, I've been developing some personal projects using the technologies below that I know/I'm learning</p> -->
+- 🎓 Graduando em **Análise e Desenvolvimento de Sistemas** (UNINTER)
+- 📊 Pós-graduado em **Engenharia de Dados**
+- 💻 Ambiente de desenvolvimento: **Linux (Fedora)** & **Windows 11**
+- 🎯 Foco atual: Desenvolvimento de Software, Arquitetura Web e Engenharia/Análise de Dados
 
-# 📖✍️💻 [PT-BR] Estou aprendendo/uso/sei 📖✍️💻
-<!-- <h2 align="center">[EN-US]📖✍️ !!! I'm learning !!! 📖✍️</h2> -->
+---
 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Ant-Design](https://img.shields.io/badge/-AntDesign-%230170FE?style=for-the-badge&logo=ant-design&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+### 🛠️ Stack & Ferramentas
 
-  <!-- <li><img align="left" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>INTERMEDIARIO - INTERMEDIATE</li>
-  <br>
-   <li><img align="left" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>INTERMEDIARIO - INTERMEDIATE</li>
-  <br>
-   <li><img align="left" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>INTERMEDIARIO - INTERMEDIATE</li>
-  <br>
-    <li><img align="left" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>APRENDENDO / LEARNING</li>
-  <br>
-      <li><img align="left" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>COMEÇANDO A APRENDER / STARTING TO LEARN</li>
-  <br>
-     <li><img align="left" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>BÁSICO / BASIC</li> -->
-  <br>
-    <!-- <li>[EN-US] 👨‍💻Studying to become a Front-End Developer <br>
-   (Or whatever is related to IT)</li> -->
-</ul>
+**Front-End**
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+</p>
 
-<h2 align="center">[PT-BR] 👨‍💻Estudando para se tornar um desenvolvedor Front-End <br> (Ou o que vier relacionado a TI)</h2>
+**Back-End, Dados & Bancos**
+<p>
+  <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=61DAFB" alt="Express.js" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" />
+</p>
 
-<!-- <ul> <h2>[PT-BR] Planejo aprender:</h2> <h2>[EN-US] I want to learn:</h2>
-  <li><img align="left" src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white" /></li>
-  <li><img align="left" src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" /></li>
-</ul>  -->
+**Infraestrutura, Sistemas & Ferramentas**
+<p>
+  <img src="https://img.shields.io/badge/Fedora-294172?style=for-the-badge&logo=fedora&logoColor=white" alt="Fedora" />
+  <img src="https://img.shields.io/badge/Windows_11-0078D6?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows 11" />
+  <img src="https://img.shields.io/badge/Docker-0DB7ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Shell Script" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+</p>
 
+---
 
-<!-- ### [PT-BR] Utilizando/Em contato com👨‍💻👨‍💻:
-### [EN-US] Using/In contact with👨‍💻👨‍💻: -->
+### 📌 Projetos em Destaque
 
-  <!-- <img align="left" alt="html5badge" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  
-  <img align="left" alt="css3badge" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  
-  <img align="left" alt="css3badge" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  
-  <img align="left" alt="jsbadge" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/> -->
+| Projeto | Descrição | Stack |
+| :--- | :--- | :--- |
+| **[CMS Project Next.js](https://github.com/Cauanz/cms-project-nextjs)** | Sistema de gerenciamento de conteúdo (CMS) construído com arquitetura moderna e roteamento dinâmico. | `Next.js` `React` `TypeScript` |
+| **[Armored Manager](https://github.com/Cauanz/Armored-Manager)** | Aplicação web para organização, gerenciamento e controle de dados/recursos. | `React` `TypeScript` `Node.js` |
+| **[App Previsão do Tempo](https://github.com/Cauanz/App-Previsao-Tempo)** | Aplicação de consulta meteorológica em tempo real com consumo de API externa e interface responsiva. | `JavaScript` `HTML5` `CSS3` `API REST` |
 
-<br>
-  
-  <h2 align="center">[PT-BR] SO's que uso:</h2> 
+---
+
+### 📊 Estatísticas no GitHub
+
 <div align="center">
-  <img src="https://img.shields.io/badge/Windows%2011-%230079d5.svg?logo=Windows%2011&logoColor=white" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Cauanz&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cauanz&layout=compact&theme=radical" alt="Top Languages" />
 </div>
-  
-  <h2 align="center">[PT-BR] Minhas redes:</h2>
-  <div align="center">
-    <a href="https://www.linkedin.com/in/cauan-zelazowski-019371252/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" /></a>
-  </div>
-
-[![](https://visitcount.itsvg.in/api?id=Cauanz&icon=0&color=0)](https://visitcount.itsvg.in)
-  
-  
-  ### [PT-BR] Fascinado por tecnologia, Buscando sempre melhorar, aprender mais e aperfeiçoar meu conhecimento, sonhando em ser profissional em programação!!!
-
-<hr>
 
 <div align="center">
-  <h2>✍️ Frase aleatória de algum programador (ou não)</h2>
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Cauanz&theme=radical" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <br />
+  <img src="https://visitcount.itsvg.in/api?id=Cauanz&icon=0&color=6" alt="Contador de visitas" />
 </div>
